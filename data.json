@@ -1,92 +1,102 @@
 [
     {
-        "titulo": "El problema de los ultraprocesados no es solo lo que llevan, sino cómo se fabrican: así es como engañan al cerebro",
-        "link": "https://www.xataka.com/medicina-y-salud/problema-ultraprocesados-no-solo-que-llevan-sino-como-se-fabrican-asi-como-enganan-al-cerebro",
+        "titulo": "Qué dicen los centenarios famosos sobre cómo llegar a los 100 años y qué opina la ciencia de sus trucos",
+        "link": "https://www.xataka.com/medicina-y-salud/que-dicen-centenarios-famosos-como-llegar-a-100-anos-que-opina-ciencia-sus-trucos",
         "medio": "Xataka",
         "idioma": "es",
-        "fecha": "07/12/2026",
+        "fecha": "08/12/2026",
         "score": 100.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** Hoy en día, la forma en que nos alimentamos va más allá de los ingredientes. Comprender cómo los alimentos ultraprocesados afectan nuestro cerebro es clave para tomar decisiones más saludables y mejorar nuestro bienestar.\n\n**HOOK:** ¿Sabías que lo que comes puede engañar a tu cerebro?\n\n**EL DATO:** Un estudio reciente comparó dos dietas con las mismas calorías y nutrientes: una con alimentos ultraprocesados y otra sin ellos. Los resultados mostraron que, a pesar de ser igual de nutritivas, la dieta ultraprocesada llevó a los participantes a comer más, revelando que el procesamiento industrial afecta nuestra respuesta cerebral al hambre.\n\n**BAJADA SANTULA:** Esto significa que, aunque un alimento parezca saludable, su forma de ser elaborado puede hacer que comamos de más. Para cuidar nuestra salud, debemos ser conscientes no solo de lo que comemos, sino también de cómo se procesa. ¡Optar por alimentos menos procesados puede ser un gran paso hacia una mejor alimentación!\n\n**REF. CULTURA:** \"La comida rápida es una forma de vida rápida\" - Anónimo."
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La longevidad es un tema que nos interesa a todos, ya que cada vez vivimos más años. ¿Qué podemos aprender de quienes han llegado a los 100? Sus consejos pueden ser la clave para mejorar nuestra calidad de vida y salud en el presente.\n\n**HOOK:** \"¿Quieres saber el secreto para llegar a los 100 años? ¡Los centenarios famosos tienen respuestas!\"\n\n**EL DATO:** La ciencia ha descubierto que la longevidad no solo depende de la genética, sino también de hábitos saludables y, en algunos casos, de pura suerte. Personas como Dick Van Dyke y Julie Andrews comparten sus secretos: mantenerse activos, tener una buena red social y una actitud positiva son claves para vivir más y mejor.\n\n**BAJADA SANTULA:** En tu día a día, esto significa que puedes empezar a cuidar de tu salud mental y física hoy mismo. Practica la actividad que amas, cultiva tus relaciones y mantén una mentalidad positiva. Cada pequeño paso cuenta hacia una vida más larga y plena.\n\n**REF. CULTURA:** \"La vida es lo que pasa mientras estás ocupado haciendo otros planes.\" - John Lennon."
     },
     {
-        "titulo": "Huawei ya tiene 100 millones de dispositivos sin Android ni iOS: ahora viene verdaderamente lo difícil",
-        "link": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
-        "medio": "Xataka",
-        "idioma": "es",
-        "fecha": "07/12/2026",
-        "score": 40.0,
-        "provider": "openai",
-        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La historia de Huawei es un ejemplo de resiliencia en tiempos de adversidad. La transición a su propio sistema operativo, HarmonyOS, no solo representa un logro tecnológico, sino también una nueva era de independencia para la compañía. Esto es relevante hoy porque nos muestra cómo las empresas pueden reinventarse y adaptarse frente a bloqueos y desafíos.\n\nHOOK: \"¿100 millones de dispositivos sin Android? Huawei lo ha logrado, pero ¿qué viene ahora?\"\n\nEL DATO: Huawei ha superado los 100 millones de dispositivos que utilizan su sistema operativo HarmonyOS. Esto incluye móviles, tablets y ordenadores, y está respaldado por más de 460,000 aplicaciones y 12 millones de desarrolladores. Aunque aún está lejos de competir con Android e iOS, su avance es significativo.\n\nBAJADA SANTULA: En un mundo donde las aplicaciones y el software son fundamentales para nuestra vida diaria, el éxito de HarmonyOS nos invita a reflexionar sobre la diversidad en el ecosistema tecnológico. Con una creciente dependencia de la inteligencia artificial local, esto podría cambiar la forma en que interactuamos con nuestros dispositivos y los servicios que utilizamos.\n\nREF. CULTURA: \"La resiliencia es aceptar tu nueva realidad, incluso si es menos buena que la que tenías antes.\" - Elizabeth Edwards."
-    },
-    {
-        "titulo": "La falta de médicos de familia perjudica más a las comunidades rurales",
-        "link": "https://www.infobae.com/salud/2026/12/07/la-falta-de-medicos-de-familia-perjudica-mas-a-las-comunidades-rurales/",
+        "titulo": "Cómo el ejercicio envía señales de los músculos al cerebro y podría ayudar a proteger la memoria",
+        "link": "https://www.infobae.com/salud/2026/12/08/como-el-ejercicio-envia-senales-de-los-musculos-al-cerebro-y-podria-ayudar-a-proteger-la-memoria/",
         "medio": "Infobae Salud",
         "idioma": "es",
-        "fecha": "07/12/2026",
+        "fecha": "08/12/2026",
         "score": 20.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La escasez de médicos de familia en comunidades rurales impacta directamente en la salud y bienestar de las personas que allí viven. Sin acceso a atención médica adecuada, estas comunidades enfrentan mayores riesgos y desigualdades en salud.\n\nHOOK: \"¿Sabías que la falta de médicos de familia puede costar vidas en el campo?\"\n\nEL DATO: Un estudio reciente revela que las comunidades rurales con pocos médicos de familia tienen más dificultades para acceder a atención preventiva y tratamiento, lo que aumenta la incidencia de enfermedades y complica el manejo de condiciones crónicas.\n\nBAJADA SANTULA: En la vida cotidiana, esto significa que si vives en una zona rural, podrías tener que viajar largas distancias para recibir atención médica básica, lo que puede retrasar diagnósticos y tratamientos, afectando tu calidad de vida.\n\nREF. CULTURA: \"El camino a casa\" de la película \"The Straight Story\", donde el protagonista viaja grandes distancias por atención, refleja el sacrificio que muchas comunidades deben hacer para cuidar su salud."
+        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La conexión entre el ejercicio y la salud mental es más fuerte de lo que pensamos. Comprender cómo el movimiento afecta nuestro cerebro puede ser clave para cuidar nuestra memoria y bienestar a largo plazo.\n\nHOOK: ¿Sabías que hacer ejercicio puede proteger tu memoria?\n\nEL DATO: Investigadores de Brasil y Canadá descubrieron que durante la actividad física, se produce una proteína que viaja por el torrente sanguíneo en pequeñas partículas. Este proceso no solo beneficia los músculos, sino que también podría ser crucial para cuidar nuestras funciones cognitivas.\n\nBAJADA SANTULA: Incorporar ejercicio regular en nuestra rutina no solo mejora nuestra salud física, sino que también puede ser una estrategia efectiva para mantener nuestra memoria a lo largo del tiempo. Ya sea caminar, correr o practicar yoga, cada movimiento cuenta.\n\nREF. CULTURA: \"Mens sana in corpore sano.\" (Una mente sana en un cuerpo sano) - Juvenal."
     },
     {
-        "titulo": "¿Quiere dejar de fumar? Conozca los programas que le ayudarán a dejarlo",
-        "link": "https://www.infobae.com/salud/2026/12/07/quiere-dejar-de-fumar-conozca-los-programas-que-le-ayudaran-a-dejarlo/",
+        "titulo": "Revise la despensa: retiran cereales con frutos rojos de 11 marcas por riesgo de atragantamiento",
+        "link": "https://www.infobae.com/salud/2026/12/08/revise-la-despensa-retiran-cereales-con-frutos-rojos-de-11-marcas-por-riesgo-de-atragantamiento/",
         "medio": "Infobae Salud",
         "idioma": "es",
-        "fecha": "07/12/2026",
+        "fecha": "08/12/2026",
         "score": 20.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** Dejar de fumar es un desafío que afecta la salud de millones de personas. Conocer los programas adecuados puede ser la clave para superar esta adicción y mejorar la calidad de vida. Hoy, más que nunca, es esencial contar con estrategias efectivas que apoyen este proceso.\n\n**HOOK:** \"¿Sabías que dejar de fumar puede ser más fácil de lo que piensas?\"\n\n**EL DATO:** Estudios demuestran que los programas de cesación tabáquica que combinan asesoramiento, terapia de reemplazo de nicotina y apoyo social aumentan hasta en un 50% las posibilidades de éxito para quienes desean dejar de fumar.\n\n**BAJADA SANTULA:** Si has intentado dejar de fumar sin éxito, no estás solo. Los programas especializados ofrecen herramientas y apoyo necesarios para que, con paciencia y dedicación, logres liberarte de esta adicción y mejorar tu salud. Investiga y encuentra el programa que mejor se adapte a ti. Cada esfuerzo cuenta.\n\n**REF. CULTURA:** \"El gran Gatsby\" de F. Scott Fitzgerald, donde el protagonista busca cambiar su destino, refleja la lucha por transformar hábitos y la perseverancia necesaria para alcanzar un nuevo comienzo."
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La seguridad alimentaria es un tema crucial que impacta directamente en la salud de nuestras familias. Con el retiro de productos del mercado, es vital que los consumidores se mantengan informados para proteger a sus seres queridos.\n\n**HOOK:** ¡Cuidado con lo que hay en tu despensa!\n\n**EL DATO:** Se han retirado cereales con frutos rojos de 11 marcas debido a un riesgo de atragantamiento. Este problema se debe a la presencia de piezas pequeñas que pueden representar un peligro, especialmente para los niños.\n\n**BAJADA SANTULA:** Revisa tu despensa y asegúrate de que no tienes estos productos en casa. La prevención comienza por estar informados y tomar decisiones responsables sobre lo que consumimos.\n\n**REF. CULTURA:** N/A"
     },
     {
-        "titulo": "Los CDC lanzan con retraso una alerta nacional por sarampión ante la proximidad de las fiestas navideñas",
-        "link": "https://www.infobae.com/salud/2026/12/07/los-cdc-lanzan-con-retraso-una-alerta-nacional-por-sarampion-ante-la-proximidad-de-las-fiestas-navidenas/",
+        "titulo": "Las pruebas genéticas ofrecen respuestas rápidas a las familias de bebés epilépticos",
+        "link": "https://www.infobae.com/salud/2026/12/08/las-pruebas-geneticas-ofrecen-respuestas-rapidas-a-las-familias-de-bebes-epilepticos/",
         "medio": "Infobae Salud",
         "idioma": "es",
-        "fecha": "07/12/2026",
+        "fecha": "08/12/2026",
         "score": 20.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** Con la llegada de las fiestas, el aumento de encuentros familiares y actividades sociales puede facilitar la propagación de enfermedades como el sarampión. Esta alerta de los CDC nos recuerda la importancia de la vacunación y la prevención en momentos de alta interacción social.\n\n**HOOK:** ¡Cuidado con el sarampión esta Navidad!\n\n**EL DATO:** Los Centros para el Control y la Prevención de Enfermedades (CDC) han emitido una alerta sobre el sarampión, especialmente ahora que se acercan las fiestas. Este virus altamente contagioso puede ser prevenido con una simple vacuna, pero su propagación puede aumentar en reuniones familiares densas.\n\n**BAJADA SANTULA:** Si planeas reunirte con seres queridos, asegúrate de que todos estén al día con sus vacunas. No solo proteges a tu familia, sino también a la comunidad. La prevención es clave en estas épocas de celebración.\n\n**REF. CULTURA:** \"La salud no lo es todo, pero sin salud, todo lo demás es nada.\" - Arthur Schopenhauer."
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La epilepsia en bebés puede ser desgastante y angustiante para las familias. Las pruebas genéticas ofrecen una luz de esperanza al proporcionar diagnósticos más rápidos y precisos, ayudando a tomar decisiones informadas sobre tratamientos y cuidados.\n\n**HOOK:** \"¿Sabías que las pruebas genéticas pueden cambiar la vida de los bebés con epilepsia?\"\n\n**EL DATO:** Un estudio reciente demuestra que las pruebas genéticas pueden identificar trastornos epilépticos en bebés en un tiempo mucho más corto que los métodos tradicionales, permitiendo así un tratamiento más efectivo desde el inicio.\n\n**BAJADA SANTULA:** Para las familias que enfrentan la incertidumbre de una convulsión en sus bebés, estas pruebas no solo significan respuestas rápidas, sino también la posibilidad de un manejo más adecuado de la enfermedad, mejorando la calidad de vida de los pequeños y sus seres queridos.\n\n**REF. CULTURA:** \"El Poder del Ahora\" de Eckhart Tolle, que nos recuerda la importancia de enfrentar el presente con información y claridad."
     },
     {
-        "titulo": "Banksying: qué es y por qué no toda distancia emocional es una señal de ruptura",
-        "link": "https://www.infobae.com/salud/2026/12/07/banksying-que-es-y-por-que-no-toda-distancia-emocional-es-una-senal-de-ruptura/",
+        "titulo": "Los contaminantes comunes de los alimentos aumentan el riesgo de hipertensión y otras enfermedades",
+        "link": "https://www.infobae.com/salud/2026/12/08/los-contaminantes-comunes-de-los-alimentos-aumentan-el-riesgo-de-hipertension-y-otras-enfermedades/",
         "medio": "Infobae Salud",
         "idioma": "es",
-        "fecha": "07/12/2026",
+        "fecha": "08/12/2026",
         "score": 20.0,
         "provider": "openai",
-        "ficha": "ÁNGULO EDITORIAL: En el contexto actual, donde las relaciones se ven afectadas por múltiples factores, entender la dinámica emocional es crucial para evitar malentendidos y promover una comunicación efectiva en pareja.\n\nHOOK: \"¿Estás a punto de romper o solo necesitas un respiro? Descúbrelo aquí.\"\n\nEL DATO: El término \"Banksying\" se refiere a aquellas personas que planean terminar una relación sin que su pareja lo note, creando una distancia emocional. Sin embargo, la distancia puede ser producto de otros factores como el estrés, conflictos no resueltos o simplemente la necesidad de un espacio personal. Es importante identificar la causa real.\n\nBAJADA SANTULA: Antes de saltar a conclusiones sobre una ruptura inminente, es clave mantener una comunicación abierta con tu pareja. Pregúntate: ¿qué está pasando realmente? A veces, un poco de espacio puede ser lo que ambos necesitan para recargar energías y resolver problemas.\n\nREF. CULTURA: \"Cien años de soledad\" de Gabriel García Márquez, donde los personajes a menudo enfrentan distancias emocionales que reflejan la complejidad de las relaciones humanas."
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La calidad de lo que comemos no solo afecta nuestra salud inmediata, sino que tiene un impacto a largo plazo en nuestra calidad de vida. Entender los contaminantes en los alimentos es crucial para prevenir enfermedades como la hipertensión, que afectan a millones de personas.\n\n**HOOK:** ¿Sabías que lo que comes puede estar elevando tu presión arterial sin que lo sepas?\n\n**EL DATO:** Estudios han demostrado que contaminantes comunes en los alimentos, como pesticidas y aditivos, están relacionados con un mayor riesgo de hipertensión y otras enfermedades crónicas. Estos elementos, presentes en muchas dietas, pueden alterar nuestro organismo de maneras que ni imaginamos.\n\n**BAJADA SANTULA:** Al elegir nuestros alimentos, es importante optar por productos frescos y orgánicos siempre que sea posible. Leer las etiquetas y conocer la procedencia de lo que consumimos puede ser un primer paso para cuidar nuestra salud y prevenir enfermedades.\n\n**REF. CULTURA:** N/A"
     },
     {
-        "titulo": "China arrasa con los microdramas hechos con IA, pero ya pone límites temáticos: menos jefes mandones y menos viajes en el tiempo",
-        "link": "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo",
-        "medio": "Xataka",
+        "titulo": "Qué es el no tiempo y por qué es importante para el cerebro a veces “no hacer nada”",
+        "link": "https://www.infobae.com/salud/ciencia/2026/12/08/que-es-el-no-tiempo-y-por-que-es-importante-para-el-cerebro-a-veces-no-hacer-nada/",
+        "medio": "Infobae Salud",
         "idioma": "es",
-        "fecha": "07/12/2026",
+        "fecha": "08/12/2026",
         "score": 20.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La regulación de China sobre los microdramas hechos con IA no solo afecta a la industria del entretenimiento, sino que también refleja una tendencia más amplia sobre cómo los gobiernos intentan moldear la cultura popular y los valores sociales. Esto es relevante hoy porque nos invita a reflexionar sobre cómo las narrativas que consumimos influyen en nuestra visión del mundo y en el comportamiento social.\n\n**HOOK:** \"¿Menos jefes mandones y viajes en el tiempo? Así cambia la TV en China.\"\n\n**EL DATO:** China ha decidido regular los microdramas producidos con inteligencia artificial, limitando temas como los jefes autoritarios, el dinero y la violencia. Estas series, que tienen episodios cortos de 60 a 90 segundos, han alcanzado más de 800 millones de usuarios en el país, generando ingresos multimillonarios.\n\n**BAJADA SANTULA:** Esta medida no solo es un intento de controlar lo que la gente ve, sino de influir en cómo piensan y sienten. En nuestra vida cotidiana, esto nos recuerda que el contenido que consumimos puede moldear nuestra percepción sobre el trabajo, las relaciones y la sociedad. Preguntémonos: ¿qué historias estamos apoyando y cuáles deberían ser contadas?\n\n**REF. CULTURA:** “1984” de George Orwell, que ilustra cómo los gobiernos pueden influir en la narrativa y la cultura a través del control de la información."
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: En un mundo que valora la productividad constante, entender la importancia de tomarse un tiempo para no hacer nada puede mejorar nuestra salud mental y creatividad. Esto no solo es relevante para profesionales, sino para cualquiera que busque equilibrio en su vida diaria.\n\nHOOK: \"¿Sabías que hacer nada puede ser la clave para un cerebro más saludable?\"\n\nEL DATO: Según el biólogo Diego Golombek, durante los momentos de “no tiempo”, nuestro cerebro activa procesos que fomentan la creatividad y la resolución de problemas. Estos períodos de pausa son esenciales para el bienestar mental, a diferencia de las interrupciones forzadas que pueden generar estrés.\n\nBAJADA SANTULA: En la rutina diaria, es fácil sentir que cada minuto debe ser productivo. Sin embargo, reservar momentos para simplemente \"estar\" puede ser fundamental para nuestra salud mental. La próxima vez que te sientas abrumado, permítete un \"no tiempo\" y observa cómo tu mente se refresca.\n\nREF. CULTURA: \"El arte de la pausa\" - una frase que resuena en la filosofía de vida de muchos pensadores, recordándonos que en la quietud también hay poder."
     },
     {
-        "titulo": "El fundador de Infosys pide seguir contratando perfiles junior: sustituirlos por IA sería \"un error para el negocio\"",
-        "link": "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
-        "medio": "Xataka",
+        "titulo": "La opinión de un médico: ¿Qué debe saber del VRS?",
+        "link": "https://www.infobae.com/salud/2026/12/08/la-opinion-de-un-medico-que-debe-saber-del-vrs/",
+        "medio": "Infobae Salud",
         "idioma": "es",
-        "fecha": "07/12/2026",
+        "fecha": "08/12/2026",
         "score": 20.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** En un mundo donde la IA parece ser la solución a todos los problemas laborales, el fundador de Infosys nos recuerda la importancia de invertir en el futuro: los jóvenes. Su llamado a seguir contratando perfiles junior es un recordatorio de que la innovación y la creatividad humana son insustituibles. ¿Por qué esto importa hoy? Porque el futuro del trabajo depende de cómo formemos y apoyemos a la nueva generación.\n\n**HOOK:** \"¿Dejar de contratar a jóvenes es un error que nos costará caro?\"\n\n**EL DATO:** Narayana Murthy, fundador de Infosys, sostiene que si las empresas dejan de contratar recién graduados, en diez años no habrá profesionales capacitados como arquitectos o gestores de proyectos. La IA puede automatizar tareas, pero no puede reemplazar el talento humano en formación.\n\n**BAJADA SANTULA:** En la vida cotidiana, esto se traduce en que las empresas deben ver a los jóvenes no solo como una carga, sino como una inversión. Cada perfil junior es una oportunidad para aportar nuevas ideas y perspectivas, esenciales para la innovación y la adaptación en un mundo que cambia rápidamente.\n\n**REF. CULTURA:** \"El aprendiz de brujo\" de Goethe, que ilustra cómo la falta de conocimiento y experiencia puede llevar a consecuencias desastrosas. Al igual que el aprendiz, si ignoramos la formación de los nuevos talentos, podríamos ver resultados negativos a largo plazo."
+        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: El Virus Respiratorio Sincitial (VRS) es una preocupación creciente en la salud pública, especialmente entre los más vulnerables. Comprenderlo es crucial para proteger a nuestros seres queridos y a nosotros mismos en esta época de enfermedades respiratorias.\n\nHOOK: \"¿Sabías que el VRS puede ser más peligroso de lo que piensas?\"\n\nEL DATO: El VRS es un virus que causa infecciones respiratorias y es especialmente peligroso para los bebés y ancianos. Se estima que casi todos los niños habrán tenido una infección por VRS para su segundo cumpleaños. \n\nBAJADA SANTULA: Con el aumento de casos durante la temporada de frío, es vital que los padres y cuidadores estén informados sobre los síntomas del VRS y cómo prevenir su propagación. Lavarse las manos y evitar el contacto cercano con personas enfermas puede hacer una gran diferencia.\n\nREF. CULTURA: \"La guerra de los mundos\" de H.G. Wells, donde se aborda la lucha contra un enemigo invisible, puede servir como metáfora de la batalla contra virus como el VRS."
     },
     {
-        "titulo": "Si quieres un móvil que haga buenas fotos, esta sería mi elección: un Google Pixel que vuelve de oferta tras el Black Friday",
-        "link": "https://www.xataka.com/seleccion/quieres-movil-que-haga-buenas-fotos-esta-seria-mi-eleccion-google-pixel-que-vuelve-oferta-black-friday",
-        "medio": "Xataka",
+        "titulo": "Recomendar la vacuna contra el VPH a edades más tempranas aumenta la vacunación infantil y favorece la prevención del cáncer, según un estudio.",
+        "link": "https://www.infobae.com/salud/2026/12/08/recomendar-la-vacuna-contra-el-vph-a-edades-mas-tempranas-aumenta-la-vacunacion-infantil-y-favorece-la-prevencion-del-cancer-segun-un-estudio/",
+        "medio": "Infobae Salud",
         "idioma": "es",
-        "fecha": "07/12/2026",
+        "fecha": "08/12/2026",
         "score": 20.0,
         "provider": "openai",
-        "ficha": "ÁNGULO EDITORIAL: En un mundo donde la calidad de las fotos que compartimos en redes sociales puede influir en nuestra imagen personal y profesional, elegir el smartphone adecuado se convierte en una decisión clave para quienes buscan destacar. Hoy, el Google Pixel 11 Pro XL se presenta como una opción accesible para capturar momentos con calidad profesional.\n\nHOOK: \"¿Quieres fotos increíbles con tu móvil? Este es el que necesitas hoy.\"\n\nEL DATO: El Google Pixel 11 Pro XL se ha destacado por su excepcional calidad fotográfica, gracias a su potente cámara y tecnologías avanzadas. No solo cuenta con una pantalla de 6,8 pulgadas y una resolución 1,5K, sino que su sistema de cámaras permite tomar fotos de alta calidad en diversas condiciones de luz.\n\nBAJADA SANTULA: Si te gusta capturar momentos especiales de tu vida o simplemente quieres mejorar tu presencia en redes sociales, invertir en un smartphone como el Google Pixel 11 Pro XL puede marcar la diferencia. Con un precio accesible en MediaMarkt y opciones de financiación, tener un dispositivo que te ayude a lucir tus fotos nunca ha sido tan fácil.\n\nREF. CULTURA: \"La vida es como una cámara: enfoca en lo bueno, saca de lo malo, y si las cosas no salen como esperabas, ¡intenta otra vez!\""
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La vacunación contra el VPH es una herramienta clave para prevenir el cáncer en la infancia. Informar sobre su importancia desde edades tempranas puede aumentar la cobertura y salvar vidas.\n\n**HOOK:** \"¿Sabías que vacunar a los niños contra el VPH a una edad temprana puede prevenir cáncer en el futuro?\"\n\n**EL DATO:** Un estudio reciente indica que recomendar la vacuna contra el VPH a edades más tempranas no solo aumenta las tasas de vacunación, sino que también juega un papel crucial en la prevención de cánceres relacionados con este virus.\n\n**BAJADA SANTULA:** En nuestra vida cotidiana, hablar sobre la vacunación y su importancia puede marcar la diferencia. No se trata solo de cumplir con un calendario de vacunas, sino de crear conciencia sobre cómo estas decisiones pueden proteger la salud de nuestros hijos a largo plazo.\n\n**REF. CULTURA:** \"El Jardín de los Finzi-Contini\" de Giorgio Bassani, que refleja cómo las decisiones sobre la salud y la protección pueden tener un impacto profundo en la vida de las personas."
+    },
+    {
+        "titulo": "¿No sabe ubicar su propia mano? Según un estudio podría los primeros síntomas del alzhéimer",
+        "link": "https://www.infobae.com/salud/2026/12/08/no-sabe-ubicar-su-propia-mano-segun-un-estudio-podria-los-primeros-sintomas-del-alzheimer/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "08/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La capacidad de reconocer nuestro propio cuerpo es fundamental. La dificultad para ubicar una mano puede ser un indicio temprano del Alzheimer, lo que subraya la importancia de la detección precoz en la salud mental.\n\n**HOOK:** \"¿No puedes encontrar tu propia mano? Podría ser más grave de lo que piensas.\"\n\n**EL DATO:** Un estudio reciente sugiere que la incapacidad para localizar partes del propio cuerpo puede ser uno de los primeros síntomas del Alzheimer. Esto ocurre porque el cerebro comienza a perder la conexión entre la percepción y la acción, lo que dificulta tareas cotidianas.\n\n**BAJADA SANTULA:** Si alguna vez te has sentido perdido al intentar tocar tu nariz o levantar una mano, no lo tomes a la ligera. Prestar atención a estos pequeños signos puede ser crucial para buscar ayuda a tiempo y mejorar la calidad de vida.\n\n**REF. CULTURA:** \"La vida es como un río: a veces fluye y a veces se estanca.\" – Proverbio, relacionado con la necesidad de estar atentos a las corrientes de nuestra salud mental."
+    },
+    {
+        "titulo": "Las personas en crisis cuelgan en solo 10 segundos cuando hay llamadas en espera en el 988",
+        "link": "https://www.infobae.com/salud/2026/12/08/las-personas-en-crisis-cuelgan-en-solo-10-segundos-cuando-hay-llamadas-en-espera-en-el-988/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "08/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "ÁNGULO EDITORIAL: En momentos de crisis, la rapidez de respuesta puede ser crucial para salvar vidas. Este dato revela la importancia de una atención inmediata en situaciones de emergencia emocional.\n\nHOOK: \"¿Sabías que solo tienes 10 segundos para hacer la diferencia en una crisis?\"\n\nEL DATO: Un estudio reciente indica que las personas que llaman a la línea de crisis 988 tienden a colgar si tienen que esperar más de 10 segundos. Esto muestra lo crítico que es brindar apoyo rápido y efectivo cuando alguien está en apuros.\n\nBAJADA SANTULA: En nuestra vida cotidiana, esto nos recuerda que la empatía y la atención inmediata pueden marcar la diferencia. Si conoces a alguien que está pasando por un momento difícil, ofrécele tu tiempo y apoyo sin dudarlo. A veces, solo se necesita escuchar para evitar que se pierda una vida.\n\nREF. CULTURA: \"En tiempos de crisis, la acción rápida puede ser la clave para la esperanza\" - N/A"
     }
 ]
