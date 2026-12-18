@@ -1,102 +1,92 @@
 [
     {
-        "titulo": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
-        "link": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
+        "titulo": "Los pescaderos lo ven claro: \"Los jóvenes no saben qué pedir en una pescadería, por eso van a Mercadona y compran una bandeja\"",
+        "link": "https://www.xataka.com/magnet/markel-pescadero-20-anos-jovenes-no-saben-que-pedir-pescaderia-eso-van-a-mercadona-compran-bandeja",
         "medio": "Xataka",
         "idioma": "es",
-        "fecha": "17/12/2026",
-        "score": 80.0,
+        "fecha": "18/12/2026",
+        "score": 40.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: Hoy en día, personalizar nuestros dispositivos es una forma de expresar nuestra identidad. Con la llegada de herramientas como Claude, la creación de widgets se vuelve accesible, permitiendo que cada usuario adapte su experiencia a sus necesidades y gustos. Esto no solo mejora la estética sino también la funcionalidad de nuestros teléfonos.\n\nHOOK: \"¿Sabías que puedes crear tu propio widget del tiempo en solo cinco minutos?\"\n\nEL DATO: Claude, una inteligencia artificial, permite a los usuarios diseñar widgets personalizados para Android e iPhone simplemente diciéndole qué quieren. No se necesitan apps adicionales y se integra de manera fluida en el dispositivo.\n\nBAJADA SANTULA: Imagina poder tener un widget que muestre exactamente el tiempo que te interesa, de la manera que más te gusta, sin complicaciones. Esto no solo mejora tu experiencia con el teléfono, sino que también te ahorra tiempo y esfuerzo cada vez que lo usas.\n\nREF. CULTURA: \"La personalización es la clave de la individualidad\", una frase que refleja cómo cada uno de nosotros busca hacer su espacio único, ya sea en tecnología o en la vida cotidiana."
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La desconexión entre las nuevas generaciones y la cultura del pescado está afectando tanto a los hábitos alimenticios como a la economía de un sector que necesita urgentemente adaptarse y educar. ¿Por qué es importante que los jóvenes redescubran el pescado en su dieta?\n\nHOOK: \"¿Por qué los jóvenes evitan las pescaderías? La respuesta puede sorprenderte.\"\n\nEL DATO: Un estudio revela que la Generación Z en España está perdiendo el interés por el pescado, y esto no se debe a que no les guste, sino a que no saben cómo comprarlo ni prepararlo. Muchos optan por productos envasados en supermercados como Mercadona, donde la experiencia de compra es más sencilla.\n\nBAJADA SANTULA: Este fenómeno nos invita a reflexionar sobre la importancia de la educación alimentaria. Si los jóvenes no saben cómo elegir o cocinar pescado, es fundamental que se implementen programas en escuelas y comunidades que enseñen sobre la riqueza y beneficios de incluir el pescado en la dieta, así como sobre la sostenibilidad de los recursos marinos.\n\nREF. CULTURA: \"El Principito\" de Antoine de Saint-Exupéry nos recuerda que \"lo esencial es invisible a los ojos.\" Muchas veces, lo que no conocemos se vuelve invisible en nuestra vida cotidiana."
     },
     {
-        "titulo": "Cinco regalos para padres primerizos (que no son ni ropita ni peluches) y les salvarán el día a día",
-        "link": "https://www.xataka.com/seleccion/cinco-regalos-para-padres-primerizos-que-no-ropita-peluches-les-salvaran-dia-a-dia",
+        "titulo": "El uso excesivo del celular, vinculado a un mayor riesgo de dolores intensos de espalda y cabeza",
+        "link": "https://www.infobae.com/salud/2026/12/18/el-uso-excesivo-del-celular-vinculado-a-un-mayor-riesgo-de-dolores-intensos-de-espalda-y-cabeza/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "18/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: El uso excesivo del celular es un fenómeno cotidiano que afecta a millones. Comprender sus efectos en la salud, como el aumento de dolores de cabeza y espalda, es crucial para tomar decisiones informadas sobre nuestro bienestar diario.\n\nHOOK: \"¿Sientes dolor de cabeza o espalda? Tu celular podría ser el culpable.\"\n\nEL DATO: Un estudio reciente ha demostrado que el uso excesivo del celular está relacionado con un mayor riesgo de sufrir dolores intensos en la cabeza y la espalda. Pasar horas mirando la pantalla puede causar tensión muscular y problemas posturales que desencadenan estos malestares.\n\nBAJADA SANTULA: Es fundamental prestar atención a cómo y cuánto usamos nuestros dispositivos móviles. Intenta hacer pausas regulares, ajustar tu postura al usar el celular y practicar ejercicios de estiramiento. Tu salud te lo agradecerá.\n\nREF. CULTURA: \"La vida es un viaje, y el dolor no debería ser parte del paisaje.\" - N/A"
+    },
+    {
+        "titulo": "Salud bucal: las señales en las encías que podrían alertar sobre problemas cardiovasculares",
+        "link": "https://www.infobae.com/salud/2026/12/18/salud-bucal-las-senales-en-las-encias-que-podrian-alertar-sobre-problemas-cardiovasculares/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "18/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La salud bucal no solo afecta nuestra sonrisa, sino que puede ser un indicador de problemas más serios, como enfermedades cardiovasculares. Conectar estos puntos puede ayudarnos a cuidar mejor de nuestra salud en general.\n\nHOOK: \"¿Sabías que tus encías pueden decirte mucho sobre tu corazón?\"\n\nEL DATO: La acumulación de bacterias en las encías dañadas puede provocar inflamación en los vasos sanguíneos. Sin embargo, la Asociación Americana del Corazón aclara que no hay evidencia que confirme una relación directa de causa y efecto entre la salud bucal y las enfermedades del corazón.\n\nBAJADA SANTULA: Mantener una buena higiene bucal no solo es clave para evitar caries y problemas dentales, sino que también puede ser una forma de cuidar tu salud cardiovascular. Un chequeo regular con el dentista puede ser más importante de lo que piensas.\n\nREF. CULTURA: N/A"
+    },
+    {
+        "titulo": "Casi la mitad de las personas con enfermedad inflamatoria intestinal sufren dolor a diario, según un estudio",
+        "link": "https://www.infobae.com/salud/2026/12/18/casi-la-mitad-de-las-personas-con-enfermedad-inflamatoria-intestinal-sufren-dolor-a-diario-segun-un-estudio/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "18/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La enfermedad inflamatoria intestinal (EII) afecta a millones de personas, y el dolor crónico que la acompaña impacta directamente en la calidad de vida. Comprender esto es crucial para quienes conviven con esta condición y para aquellos que desean empatizar con sus realidades.\n\nHOOK: \"¿Sabías que casi la mitad de quienes tienen enfermedad inflamatoria intestinal sufren dolor todos los días?\"\n\nEL DATO: Un reciente estudio revela que cerca del 50% de las personas con enfermedad inflamatoria intestinal experimentan dolor crónico a diario. Esto no solo afecta su bienestar físico, sino también su salud mental y emocional.\n\nBAJADA SANTULA: Es fundamental reconocer que el dolor crónico no es solo un síntoma, sino una realidad que limita la vida cotidiana de muchas personas. Al hablar abiertamente sobre esto, podemos generar empatía y apoyo para quienes enfrentan esta lucha diariamente.\n\nREF. CULTURA: \"La vida es dolor, pero eso no significa que no podamos encontrar momentos de felicidad.\" - N/A"
+    },
+    {
+        "titulo": "Los expertos reclaman una mejor atención médica para policías y bomberos con conmociones cerebrales",
+        "link": "https://www.infobae.com/salud/2026/12/18/los-expertos-reclaman-una-mejor-atencion-medica-para-policias-y-bomberos-con-conmociones-cerebrales/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "18/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La salud de quienes arriesgan su vida por nuestra seguridad es una prioridad. Es crucial que reciban atención adecuada tras sufrir conmociones cerebrales, no solo por su bienestar, sino también por el impacto que esto tiene en nuestras comunidades.\n\nHOOK: \"¿Sabías que los héroes que nos protegen a menudo no reciben la atención que merecen?\"\n\nEL DATO: Estudios han demostrado que policías y bomberos son propensos a sufrir conmociones cerebrales, pero su atención médica suele ser insuficiente. Esto puede llevar a problemas de salud a largo plazo que no solo afectan a ellos, sino también a sus familias y comunidades.\n\nBAJADA SANTULA: Como ciudadanos, debemos abogar por una mejor atención para aquellos que nos cuidan. Si exigimos cambios en el sistema de salud, contribuimos a un entorno más seguro para todos.\n\nREF. CULTURA: \"La vida de los demás es nuestra responsabilidad.\" - N/A"
+    },
+    {
+        "titulo": "Un medicamento común para el asma se vincula a un mayor riesgo de insomnio y pesadillas en preescolares",
+        "link": "https://www.infobae.com/salud/2026/12/18/un-medicamento-comun-para-el-asma-se-vincula-a-un-mayor-riesgo-de-insomnio-y-pesadillas-en-preescolares/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "18/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La salud de nuestros niños es una prioridad. Recientes investigaciones han encontrado que un medicamento común para el asma podría estar afectando la calidad del sueño en los más pequeños. Es crucial que los padres estén informados sobre los efectos secundarios de los tratamientos que sus hijos reciben.\n\n**HOOK:** ¿Puede un medicamento para el asma causar pesadillas en los niños? ¡La respuesta te sorprenderá!\n\n**EL DATO:** Un estudio reciente ha revelado que el uso de un medicamento común para el asma en preescolares está asociado con un mayor riesgo de insomnio y pesadillas. Esto significa que, aunque el medicamento ayuda a controlar el asma, también podría estar perjudicando la calidad del sueño de los niños.\n\n**BAJADA SANTULA:** Si tu hijo tiene asma y está tomando este medicamento, es importante que hables con su médico sobre los posibles efectos secundarios. Asegúrate de que su tratamiento sea seguro y eficaz, no solo para su salud pulmonar, sino también para su bienestar general y su descanso nocturno.\n\n**REF. CULTURA:** \"Dormir es la mejor meditación\" - Dalai Lama. Este recordatorio nos invita a considerar la importancia del sueño en la salud de nuestros hijos."
+    },
+    {
+        "titulo": "Cuál es el condimento que puede ayudar a proteger el cerebro ante el Alzhéimer, según un neurólogo",
+        "link": "https://www.infobae.com/salud/2026/12/18/cual-es-el-condimento-que-puede-ayudar-a-proteger-el-cerebro-ante-el-alzheimer-segun-un-neurologo/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "18/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La salud cerebral es crucial en un mundo donde el Alzheimer afecta a millones. Con una simple especia, podemos tomar medidas proactivas para cuidar nuestra mente y mejorar nuestra calidad de vida.\n\nHOOK: ¡Una especia puede ser tu mejor aliada contra el Alzheimer!\n\nEL DATO: Según el neurólogo William Scott Burgin, un condimento específico podría ayudar a reducir la acumulación de placas amiloides en el cerebro, que están asociadas con el deterioro cognitivo y el Alzheimer.\n\nBAJADA SANTULA: Incorporar esta especia en tu dieta diaria es sencillo. Úsala en tus comidas, desde sopas hasta guisos, y no solo potenciarás el sabor de tus platos, sino que también estarás cuidando tu salud mental a largo plazo.\n\nREF. CULTURA: \"El poder de la mente es como un músculo; cuanto más lo usas, más fuerte se vuelve\"."
+    },
+    {
+        "titulo": "Agustín Conde, secretario de Defensa español: “Hoy el salario mínimo de cualquier oficio civil gana más que un soldado que se juega la vida”",
+        "link": "https://www.xataka.com/magnet/agustin-conde-secretario-defensa-espanol-hoy-salario-minimo-cualquier-oficio-civil-gana-que-soldado-que-se-juega-vida",
         "medio": "Xataka",
         "idioma": "es",
-        "fecha": "17/12/2026",
-        "score": 60.0,
+        "fecha": "18/12/2026",
+        "score": 20.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La llegada de un bebé transforma la vida de los padres, pero entre la emoción y el caos, lo que más valoran son las herramientas que les permiten manejar su nueva realidad con más facilidad y menos estrés. En lugar de regalos tradicionales, es esencial pensar en opciones que realmente marquen la diferencia en su día a día.\n\nHOOK: ¡Olvídate de los peluches! Te traemos regalos prácticos para padres primerizos.\n\nEL DATO: Según estudios recientes, los padres primerizos enfrentan un aumento significativo en el estrés y la falta de sueño. Las herramientas diseñadas para simplificar la rutina y proporcionar descanso son vitales para su bienestar y el del bebé.\n\nBAJADA SANTULA: En lugar de llenar los armarios con ropa que nunca se usará, considera regalar gadgets que hagan la vida más fácil. Una papelera para pañales que sella olores, un vigilabebés con pantalla, o una máquina de ruido blanco pueden ser esos pequeños aliados que transforman la experiencia de ser padre.\n\nREF. CULTURA: N/A"
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La discrepancia salarial entre los soldados y los trabajadores civiles pone en jaque la seguridad nacional. Si un ejército no puede atraer personal, ¿quién protegerá nuestro país? Hoy más que nunca, es importante entender las consecuencias de no valorar adecuadamente a aquellos que arriesgan sus vidas.\n\nHOOK: \"¿Sabías que un soldado gana menos que un trabajador en cualquier oficio civil?\"\n\nEL DATO: Actualmente, el salario mínimo de un soldado en España es inferior al de muchas profesiones civiles, a pesar de que estos últimos se juegan la vida y enfrentan riesgos diaria y constantemente.\n\nBAJADA SANTULA: La falta de incentivos económicos puede llevar a una crisis de recursos humanos en el ejército. Esto no solo afecta a las fuerzas armadas, sino que pone en riesgo la seguridad del país, ya que un ejército bien preparado y motivado es crucial para la defensa nacional.\n\nREF. CULTURA: \"Sin un ejército fuerte, no hay paz.\" - N/A"
     },
     {
-        "titulo": "Nuevas guías para prevenir infartos y ACV: advierten que la aterosclerosis puede comenzar en la infancia",
-        "link": "https://www.infobae.com/salud/2026/12/17/nuevas-guias-para-prevenir-infartos-y-acv-advierten-que-la-aterosclerosis-puede-comenzar-en-la-infancia/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "17/12/2026",
-        "score": 40.0,
-        "provider": "openai",
-        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La salud cardíaca no es solo un tema de adultos; empieza desde la infancia. Comprender esto puede cambiar la forma en que cuidamos a nuestros niños y a nosotros mismos.\n\nHOOK: \"¿Sabías que la aterosclerosis puede comenzar en la infancia? ¡Es hora de actuar ahora!\"\n\nEL DATO: Nuevas guías del Colegio Americano de Cardiología y la Asociación Americana del Corazón revelan que los hábitos saludables deben ser inculcados desde pequeños para prevenir infartos y ACV en el futuro. Esto incluye una dieta equilibrada, actividad física regular y chequeos médicos.\n\nBAJADA SANTULA: Adoptar hábitos saludables desde la infancia no solo protege el corazón de los más jóvenes, sino que también establece un modelo a seguir para toda la familia. Hacer ejercicio juntos o preparar comidas saludables puede ser una excelente manera de comenzar.\n\nREF. CULTURA: \"El viaje de mil millas comienza con un solo paso.\" - Lao Tzu."
-    },
-    {
-        "titulo": "¿Mejor el ejercicio físico el sueño tras la menopausia?",
-        "link": "https://www.infobae.com/salud/2026/12/17/mejor-el-ejercicio-fisico-el-sueno-tras-la-menopausia/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "17/12/2026",
-        "score": 40.0,
-        "provider": "openai",
-        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La menopausia es una etapa que puede afectar significativamente la calidad del sueño en las mujeres. Entender cómo el ejercicio físico puede ser una herramienta para mejorar este aspecto es crucial para promover un bienestar integral en esta fase de la vida.\n\nHOOK: ¡Dormir mejor tras la menopausia podría estar a solo un ejercicio de distancia!\n\nEL DATO: Un estudio reciente sugiere que las mujeres que realizan actividad física regular experimentan mejoras en la calidad del sueño después de la menopausia. Esto se debe a que el ejercicio ayuda a regular las hormonas y reduce los síntomas como los sofocos.\n\nBAJADA SANTULA: Incorporar al menos 30 minutos de ejercicio moderado a tu rutina diaria puede no solo mejorar tu sueño, sino también tu estado de ánimo y energía. Es un pequeño cambio que puede tener un gran impacto en tu vida diaria.\n\nREF. CULTURA: \"El cuerpo humano es el mejor retrato del alma.\" - Ludwig Wittgenstein."
-    },
-    {
-        "titulo": "Cuál es el aderezo habitual que preocupa a los oncólogos por sus posibles riesgos",
-        "link": "https://www.infobae.com/salud/2026/12/17/cual-es-el-aderezo-habitual-que-preocupa-a-los-oncologos-por-sus-posibles-riesgos/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "17/12/2026",
-        "score": 40.0,
-        "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La preocupación por la salud es un tema que nos toca a todos, especialmente cuando se trata de alimentos que consumimos a diario. Este aderezo, que parece inofensivo, podría tener efectos negativos en nuestra salud a largo plazo. Es fundamental que tomemos decisiones informadas sobre lo que ponemos en nuestras mesas.\n\n**HOOK:** \"¿Sabías que el aderezo que usas a diario podría ser más peligroso de lo que crees?\"\n\n**EL DATO:** Muchos aderezos embotellados contienen azúcar añadida como su ingrediente principal. Esto no solo puede contribuir al aumento de peso, sino que también se ha vinculado a un mayor riesgo de enfermedades crónicas, incluyendo ciertos tipos de cáncer, según oncólogos.\n\n**BAJADA SANTULA:** Es importante leer las etiquetas y optar por versiones sin azúcar o hacer nuestros propios aderezos en casa. Un simple cambio en tu dieta puede marcar una gran diferencia en tu salud a largo plazo.\n\n**REF. CULTURA:** \"La salud es la verdadera riqueza\" - Mahatma Gandhi."
-    },
-    {
-        "titulo": "Amazon todavía vende el Fire TV Stick que permite instalar apps externas. Y además se puede comprar de oferta",
-        "link": "https://www.xataka.com/seleccion/amazon-todavia-vende-fire-tv-stick-que-permite-instalar-apps-externas-se-puede-comprar-oferta",
+        "titulo": "\"Si no frenamos la IA, los seres humanos quedarán obsoletos\", un investigador de Anthropic advierte sobre el futuro del empleo",
+        "link": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
         "medio": "Xataka",
         "idioma": "es",
-        "fecha": "17/12/2026",
-        "score": 40.0,
-        "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** En un mundo donde las opciones de entretenimiento se multiplican, tener la flexibilidad de instalar tus aplicaciones favoritas en un dispositivo de streaming es crucial. A pesar de las limitaciones de algunos modelos, el Fire TV Stick 4K Plus sigue siendo una opción accesible y versátil.\n\n**HOOK:** \"¿Quieres un Fire TV Stick que te deje instalar lo que quieras? ¡Este es el tuyo!\"\n\n**EL DATO:** A pesar de la llegada de VegaOS que limita la instalación de apps externas en algunos dispositivos de Amazon, el Fire TV Stick 4K Plus mantiene FireOS, permitiendo una mayor personalización y acceso a tus aplicaciones preferidas. Este modelo está actualmente en oferta por 37,99 euros.\n\n**BAJADA SANTULA:** Si eres un amante del streaming y valoras poder elegir qué aplicaciones usar, el Fire TV Stick 4K Plus es una excelente opción. Con su precio en oferta, puedes disfrutar de tus series y películas sin restricciones, mientras aprovechas tecnologías como Dolby para una mejor experiencia audiovisual.\n\n**REF. CULTURA:** \"La libertad de elegir\" - una reflexión sobre cómo la personalización en la tecnología se ha convertido en un valor central en nuestra vida cotidiana."
-    },
-    {
-        "titulo": "La microbiota fecal podría mejorar los resultados del trasplante de células madre",
-        "link": "https://www.infobae.com/salud/2026/12/17/la-microbiota-fecal-podria-mejorar-los-resultados-del-trasplante-de-celulas-madre/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "17/12/2026",
+        "fecha": "18/12/2026",
         "score": 20.0,
         "provider": "openai",
-        "ficha": "ÁNGULO EDITORIAL: La salud intestinal está cada vez más relacionada con nuestra salud general. Entender cómo la microbiota fecal puede influir en tratamientos críticos como el trasplante de células madre puede significar una mejora significativa en los resultados para los pacientes, lo que toca a muchas personas hoy, desde pacientes hasta familiares y profesionales de la salud.\n\nHOOK: \"¿Sabías que lo que hay en tu intestino podría salvar vidas?\"\n\nEL DATO: Un nuevo estudio sugiere que la microbiota fecal, el conjunto de microorganismos que habitan en nuestros intestinos, podría ayudar a mejorar la eficacia de los trasplantes de células madre, facilitando la recuperación y reduciendo complicaciones.\n\nBAJADA SANTULA: Si estás enfrentando un tratamiento de trasplante de células madre o conoces a alguien que lo esté, es fundamental considerar la salud intestinal. Mantener una microbiota equilibrada podría ser clave para un mejor pronóstico y una recuperación más rápida.\n\nREF. CULTURA: “El intestino es el segundo cerebro” - N/A."
-    },
-    {
-        "titulo": "Conozca las opciones de tratamiento para perder peso",
-        "link": "https://www.infobae.com/salud/2026/12/17/conozca-las-opciones-de-tratamiento-para-perder-peso/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "17/12/2026",
-        "score": 20.0,
-        "provider": "openai",
-        "ficha": "ÁNGULO EDITORIAL: En un mundo donde la obesidad y el sobrepeso son problemas crecientes, entender las opciones de tratamiento para perder peso es fundamental no solo para la salud individual, sino también para mejorar la calidad de vida y prevenir enfermedades crónicas.\n\nHOOK: \"¡Perder peso no es solo una cuestión estética, es una cuestión de salud!\"\n\nEL DATO: Existen múltiples enfoques para perder peso, desde cambios en la dieta y actividad física hasta tratamientos médicos y quirúrgicos. Según estudios, la combinación de una alimentación saludable y ejercicio regular es el método más efectivo, mientras que tratamientos como medicamentos y cirugía son opciones para quienes no logran resultados con métodos convencionales.\n\nBAJADA SANTULA: Si te has preguntado por qué es tan difícil perder peso, no estás solo. Muchas personas luchan con esta batalla. Conocer las diferentes opciones de tratamiento puede abrirte nuevas puertas. Ya sea ajustando tus hábitos diarios o considerando apoyo médico, cada paso cuenta en el camino hacia una vida más saludable.\n\nREF. CULTURA: \"El Alquimista\" de Paulo Coelho nos recuerda que cada viaje es único y que, a veces, necesitamos explorar diferentes caminos para encontrar el que nos lleve a nuestro destino deseado."
-    },
-    {
-        "titulo": "Tamiflu no mejora la supervivencia de pacientes con influenza en estado crítico y podría aumentar el riesgo de muerte",
-        "link": "https://www.infobae.com/salud/2026/12/17/tamiflu-no-mejora-la-supervivencia-de-pacientes-con-influenza-en-estado-critico-y-podria-aumentar-el-riesgo-de-muerte/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "17/12/2026",
-        "score": 20.0,
-        "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La reciente investigación sobre el Tamiflu pone en evidencia que, aunque es un medicamento comúnmente recetado para la influenza, no mejora la supervivencia de los pacientes en estado crítico y podría incluso ser perjudicial. Esto es crucial para quienes enfrentan decisiones sobre tratamientos en momentos de crisis sanitaria.\n\n**HOOK:** ¿Tamiflu realmente salva vidas? La respuesta podría sorprenderte.\n\n**EL DATO:** Un estudio reciente revela que el Tamiflu no solo no mejora la supervivencia de los pacientes con influenza en estado crítico, sino que podría aumentar el riesgo de muerte en ciertos casos. Esto desafía la percepción generalizada de que este antiviral es un tratamiento seguro y efectivo.\n\n**BAJADA SANTULA:** Es importante que tanto pacientes como médicos revisen y cuestionen el uso de medicamentos convencionales. La salud es un tema crítico y cada decisión cuenta. En lugar de asumir que un tratamiento es la mejor opción, siempre es recomendable buscar información actualizada y discutir alternativas.\n\n**REF. CULTURA:** \"El médico debe ser un investigador antes que un curador.\" - Hipócrates."
-    },
-    {
-        "titulo": "La COVID podría duplicar el riesgo de artritis reumatoide y otras enfermedades reumáticas",
-        "link": "https://www.infobae.com/salud/2026/12/17/la-covid-podria-duplicar-el-riesgo-de-artritis-reumatoide-y-otras-enfermedades-reumaticas/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "17/12/2026",
-        "score": 20.0,
-        "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La COVID-19 no solo afecta nuestro sistema respiratorio, sino que también puede tener consecuencias a largo plazo en nuestra salud articular. Comprender estos riesgos es crucial para tomar decisiones informadas sobre nuestra salud.\n\nHOOK: \"¿Te imaginas que un virus pueda cambiar tu futuro de salud articular?\"\n\nEL DATO: Un estudio reciente indica que las personas que han tenido COVID-19 podrían tener un riesgo duplicado de desarrollar artritis reumatoide y otras enfermedades reumáticas. Esto significa que, además de las complicaciones respiratorias, la enfermedad puede dejar huellas en nuestras articulaciones.\n\nBAJADA SANTULA: Es vital que aquellos que han tenido COVID-19 estén atentos a cualquier síntoma relacionado con las articulaciones, como dolor o inflamación. Consultar a un médico puede ayudar a detectar posibles problemas a tiempo y recibir el tratamiento adecuado.\n\nREF. CULTURA: \"La vida es un río que fluye, y a veces, los obstáculos son inesperados.\" - N/A"
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La inteligencia artificial está transformando el mercado laboral a una velocidad alarmante. ¿Estamos preparados para un futuro donde nuestras habilidades sean reemplazadas por máquinas? Este tema no solo afecta a los tecnólogos, sino a todos los trabajadores. \n\nHOOK: \"¿Estamos a un paso de volvernos obsoletos? La IA podría tener la respuesta.\"\n\nEL DATO: Según Tao Lin, investigador de IA en Anthropic, si no regulamos el desarrollo de la inteligencia artificial, podríamos enfrentar una realidad donde la mayoría de los empleos humanos sean reemplazados por máquinas. A lo largo de la historia, tecnologías como los telares o las máquinas de escribir han provocado la obsolescencia de ciertas profesiones, pero la IA lleva esto a un nuevo nivel.\n\nBAJADA SANTULA: Este es un llamado a la acción. La evolución de la IA no solo requiere habilidades técnicas, sino también una adaptación continua de nuestra mentalidad y habilidades. Es esencial que los trabajadores se preparen para roles que complementen a la IA, en lugar de competir con ella. La educación y la capacitación serán claves para mantener la relevancia en el mundo laboral.\n\nREF. CULTURA: \"La historia se repite, pero esta vez, la máquina puede aprender\". (N/A)"
     }
 ]
