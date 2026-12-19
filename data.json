@@ -1,92 +1,102 @@
 [
     {
-        "titulo": "Los pescaderos lo ven claro: \"Los jóvenes no saben qué pedir en una pescadería, por eso van a Mercadona y compran una bandeja\"",
-        "link": "https://www.xataka.com/magnet/markel-pescadero-20-anos-jovenes-no-saben-que-pedir-pescaderia-eso-van-a-mercadona-compran-bandeja",
+        "titulo": "El Wrapped de Spotify es solo el síntoma de algo: ya solo sabemos explicarnos a través de los datos de consumo",
+        "link": "https://www.xataka.com/streaming/wrapped-spotify-solo-sintoma-algo-solo-sabemos-explicarnos-a-traves-datos-consumo",
         "medio": "Xataka",
         "idioma": "es",
-        "fecha": "18/12/2026",
+        "fecha": "19/12/2026",
+        "score": 60.0,
+        "provider": "openai",
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** En un mundo donde los datos dominan nuestras vidas, el Wrapped de Spotify se ha convertido en una forma de autoexpresión y conexión social. Nos recuerda que, a través de nuestros hábitos de consumo, podemos contar nuestra historia personal y conectar con otros en la era digital. ¿Por qué es crucial? Porque refleja cómo definimos nuestras identidades en base a lo que escuchamos y vemos.\n\n**HOOK:** \"¿Sabías que tu música puede contar más de ti que tus palabras?\"\n\n**EL DATO:** Cada diciembre, Spotify nos ofrece un resumen de nuestras canciones y artistas favoritos del año, pero este fenómeno va más allá de la música. Nos muestra cómo los datos de consumo se han convertido en una extensión de nuestra identidad, permitiéndonos compartir quiénes somos a través de lo que elegimos escuchar.\n\n**BAJADA SANTULA:** Imagina que cada vez que compartes tu Wrapped, no solo muestras tus gustos musicales, sino que también compartes tus experiencias, emociones y momentos significativos del año. Esto nos invita a reflexionar sobre cómo los datos que consumimos influyen en nuestra vida cotidiana y en nuestras relaciones. Es un recordatorio de que, en un mundo saturado de información, necesitamos encontrar formas auténticas de expresarnos.\n\n**REF. CULTURA:** \"La música es el lenguaje universal\" - Henry Wadsworth Longfellow."
+    },
+    {
+        "titulo": "León quiere fabricar 140.000 toneladas de metanol verde al año. Para conseguirlo ha fichado a una empresa de Bill Gates",
+        "link": "https://www.xataka.com/energia/leon-quiere-fabricar-140-000-toneladas-metanol-verde-al-ano-para-conseguirlo-ha-fichado-a-empresa-bill-gates",
+        "medio": "Xataka",
+        "idioma": "es",
+        "fecha": "19/12/2026",
         "score": 40.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La desconexión entre las nuevas generaciones y la cultura del pescado está afectando tanto a los hábitos alimenticios como a la economía de un sector que necesita urgentemente adaptarse y educar. ¿Por qué es importante que los jóvenes redescubran el pescado en su dieta?\n\nHOOK: \"¿Por qué los jóvenes evitan las pescaderías? La respuesta puede sorprenderte.\"\n\nEL DATO: Un estudio revela que la Generación Z en España está perdiendo el interés por el pescado, y esto no se debe a que no les guste, sino a que no saben cómo comprarlo ni prepararlo. Muchos optan por productos envasados en supermercados como Mercadona, donde la experiencia de compra es más sencilla.\n\nBAJADA SANTULA: Este fenómeno nos invita a reflexionar sobre la importancia de la educación alimentaria. Si los jóvenes no saben cómo elegir o cocinar pescado, es fundamental que se implementen programas en escuelas y comunidades que enseñen sobre la riqueza y beneficios de incluir el pescado en la dieta, así como sobre la sostenibilidad de los recursos marinos.\n\nREF. CULTURA: \"El Principito\" de Antoine de Saint-Exupéry nos recuerda que \"lo esencial es invisible a los ojos.\" Muchas veces, lo que no conocemos se vuelve invisible en nuestra vida cotidiana."
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La transición hacia energías más limpias es una prioridad global. La apuesta por el metanol verde no solo representa un avance en la lucha contra el cambio climático, sino que también puede transformar nuestra economía y crear nuevos empleos en España.\n\nHOOK: \"¿Puede el metanol verde cambiar el futuro de la energía? ¡Descúbrelo!\"\n\nEL DATO: La planta de La Robla Green en León se propone producir 140.000 toneladas de metanol verde al año, utilizando tecnología avanzada de Electric Hydrogen, respaldada por Bill Gates. Esto podría revolucionar el sector del hidrógeno renovable, que es clave para descarbonizar industrias y transportes difíciles de electrificar.\n\nBAJADA SANTULA: Esto no solo es un proyecto energético; es una oportunidad para España de liderar en innovación ecológica. La llegada de esta planta podría significar empleos verdes y un impulso a la economía local, además de contribuir a un futuro más sostenible para todos.\n\nREF. CULTURA: \"El hombre en el umbral\" de Hermann Hesse, que nos recuerda que cada cambio importante comienza con un paso audaz hacia lo desconocido."
     },
     {
-        "titulo": "El uso excesivo del celular, vinculado a un mayor riesgo de dolores intensos de espalda y cabeza",
-        "link": "https://www.infobae.com/salud/2026/12/18/el-uso-excesivo-del-celular-vinculado-a-un-mayor-riesgo-de-dolores-intensos-de-espalda-y-cabeza/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "18/12/2026",
-        "score": 20.0,
-        "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: El uso excesivo del celular es un fenómeno cotidiano que afecta a millones. Comprender sus efectos en la salud, como el aumento de dolores de cabeza y espalda, es crucial para tomar decisiones informadas sobre nuestro bienestar diario.\n\nHOOK: \"¿Sientes dolor de cabeza o espalda? Tu celular podría ser el culpable.\"\n\nEL DATO: Un estudio reciente ha demostrado que el uso excesivo del celular está relacionado con un mayor riesgo de sufrir dolores intensos en la cabeza y la espalda. Pasar horas mirando la pantalla puede causar tensión muscular y problemas posturales que desencadenan estos malestares.\n\nBAJADA SANTULA: Es fundamental prestar atención a cómo y cuánto usamos nuestros dispositivos móviles. Intenta hacer pausas regulares, ajustar tu postura al usar el celular y practicar ejercicios de estiramiento. Tu salud te lo agradecerá.\n\nREF. CULTURA: \"La vida es un viaje, y el dolor no debería ser parte del paisaje.\" - N/A"
-    },
-    {
-        "titulo": "Salud bucal: las señales en las encías que podrían alertar sobre problemas cardiovasculares",
-        "link": "https://www.infobae.com/salud/2026/12/18/salud-bucal-las-senales-en-las-encias-que-podrian-alertar-sobre-problemas-cardiovasculares/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "18/12/2026",
-        "score": 20.0,
-        "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La salud bucal no solo afecta nuestra sonrisa, sino que puede ser un indicador de problemas más serios, como enfermedades cardiovasculares. Conectar estos puntos puede ayudarnos a cuidar mejor de nuestra salud en general.\n\nHOOK: \"¿Sabías que tus encías pueden decirte mucho sobre tu corazón?\"\n\nEL DATO: La acumulación de bacterias en las encías dañadas puede provocar inflamación en los vasos sanguíneos. Sin embargo, la Asociación Americana del Corazón aclara que no hay evidencia que confirme una relación directa de causa y efecto entre la salud bucal y las enfermedades del corazón.\n\nBAJADA SANTULA: Mantener una buena higiene bucal no solo es clave para evitar caries y problemas dentales, sino que también puede ser una forma de cuidar tu salud cardiovascular. Un chequeo regular con el dentista puede ser más importante de lo que piensas.\n\nREF. CULTURA: N/A"
-    },
-    {
-        "titulo": "Casi la mitad de las personas con enfermedad inflamatoria intestinal sufren dolor a diario, según un estudio",
-        "link": "https://www.infobae.com/salud/2026/12/18/casi-la-mitad-de-las-personas-con-enfermedad-inflamatoria-intestinal-sufren-dolor-a-diario-segun-un-estudio/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "18/12/2026",
-        "score": 20.0,
-        "provider": "openai",
-        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La enfermedad inflamatoria intestinal (EII) afecta a millones de personas, y el dolor crónico que la acompaña impacta directamente en la calidad de vida. Comprender esto es crucial para quienes conviven con esta condición y para aquellos que desean empatizar con sus realidades.\n\nHOOK: \"¿Sabías que casi la mitad de quienes tienen enfermedad inflamatoria intestinal sufren dolor todos los días?\"\n\nEL DATO: Un reciente estudio revela que cerca del 50% de las personas con enfermedad inflamatoria intestinal experimentan dolor crónico a diario. Esto no solo afecta su bienestar físico, sino también su salud mental y emocional.\n\nBAJADA SANTULA: Es fundamental reconocer que el dolor crónico no es solo un síntoma, sino una realidad que limita la vida cotidiana de muchas personas. Al hablar abiertamente sobre esto, podemos generar empatía y apoyo para quienes enfrentan esta lucha diariamente.\n\nREF. CULTURA: \"La vida es dolor, pero eso no significa que no podamos encontrar momentos de felicidad.\" - N/A"
-    },
-    {
-        "titulo": "Los expertos reclaman una mejor atención médica para policías y bomberos con conmociones cerebrales",
-        "link": "https://www.infobae.com/salud/2026/12/18/los-expertos-reclaman-una-mejor-atencion-medica-para-policias-y-bomberos-con-conmociones-cerebrales/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "18/12/2026",
-        "score": 20.0,
-        "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La salud de quienes arriesgan su vida por nuestra seguridad es una prioridad. Es crucial que reciban atención adecuada tras sufrir conmociones cerebrales, no solo por su bienestar, sino también por el impacto que esto tiene en nuestras comunidades.\n\nHOOK: \"¿Sabías que los héroes que nos protegen a menudo no reciben la atención que merecen?\"\n\nEL DATO: Estudios han demostrado que policías y bomberos son propensos a sufrir conmociones cerebrales, pero su atención médica suele ser insuficiente. Esto puede llevar a problemas de salud a largo plazo que no solo afectan a ellos, sino también a sus familias y comunidades.\n\nBAJADA SANTULA: Como ciudadanos, debemos abogar por una mejor atención para aquellos que nos cuidan. Si exigimos cambios en el sistema de salud, contribuimos a un entorno más seguro para todos.\n\nREF. CULTURA: \"La vida de los demás es nuestra responsabilidad.\" - N/A"
-    },
-    {
-        "titulo": "Un medicamento común para el asma se vincula a un mayor riesgo de insomnio y pesadillas en preescolares",
-        "link": "https://www.infobae.com/salud/2026/12/18/un-medicamento-comun-para-el-asma-se-vincula-a-un-mayor-riesgo-de-insomnio-y-pesadillas-en-preescolares/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "18/12/2026",
-        "score": 20.0,
-        "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La salud de nuestros niños es una prioridad. Recientes investigaciones han encontrado que un medicamento común para el asma podría estar afectando la calidad del sueño en los más pequeños. Es crucial que los padres estén informados sobre los efectos secundarios de los tratamientos que sus hijos reciben.\n\n**HOOK:** ¿Puede un medicamento para el asma causar pesadillas en los niños? ¡La respuesta te sorprenderá!\n\n**EL DATO:** Un estudio reciente ha revelado que el uso de un medicamento común para el asma en preescolares está asociado con un mayor riesgo de insomnio y pesadillas. Esto significa que, aunque el medicamento ayuda a controlar el asma, también podría estar perjudicando la calidad del sueño de los niños.\n\n**BAJADA SANTULA:** Si tu hijo tiene asma y está tomando este medicamento, es importante que hables con su médico sobre los posibles efectos secundarios. Asegúrate de que su tratamiento sea seguro y eficaz, no solo para su salud pulmonar, sino también para su bienestar general y su descanso nocturno.\n\n**REF. CULTURA:** \"Dormir es la mejor meditación\" - Dalai Lama. Este recordatorio nos invita a considerar la importancia del sueño en la salud de nuestros hijos."
-    },
-    {
-        "titulo": "Cuál es el condimento que puede ayudar a proteger el cerebro ante el Alzhéimer, según un neurólogo",
-        "link": "https://www.infobae.com/salud/2026/12/18/cual-es-el-condimento-que-puede-ayudar-a-proteger-el-cerebro-ante-el-alzheimer-segun-un-neurologo/",
-        "medio": "Infobae Salud",
-        "idioma": "es",
-        "fecha": "18/12/2026",
-        "score": 20.0,
-        "provider": "openai",
-        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La salud cerebral es crucial en un mundo donde el Alzheimer afecta a millones. Con una simple especia, podemos tomar medidas proactivas para cuidar nuestra mente y mejorar nuestra calidad de vida.\n\nHOOK: ¡Una especia puede ser tu mejor aliada contra el Alzheimer!\n\nEL DATO: Según el neurólogo William Scott Burgin, un condimento específico podría ayudar a reducir la acumulación de placas amiloides en el cerebro, que están asociadas con el deterioro cognitivo y el Alzheimer.\n\nBAJADA SANTULA: Incorporar esta especia en tu dieta diaria es sencillo. Úsala en tus comidas, desde sopas hasta guisos, y no solo potenciarás el sabor de tus platos, sino que también estarás cuidando tu salud mental a largo plazo.\n\nREF. CULTURA: \"El poder de la mente es como un músculo; cuanto más lo usas, más fuerte se vuelve\"."
-    },
-    {
-        "titulo": "Agustín Conde, secretario de Defensa español: “Hoy el salario mínimo de cualquier oficio civil gana más que un soldado que se juega la vida”",
-        "link": "https://www.xataka.com/magnet/agustin-conde-secretario-defensa-espanol-hoy-salario-minimo-cualquier-oficio-civil-gana-que-soldado-que-se-juega-vida",
+        "titulo": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa",
+        "link": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
         "medio": "Xataka",
         "idioma": "es",
-        "fecha": "18/12/2026",
-        "score": 20.0,
+        "fecha": "19/12/2026",
+        "score": 40.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La discrepancia salarial entre los soldados y los trabajadores civiles pone en jaque la seguridad nacional. Si un ejército no puede atraer personal, ¿quién protegerá nuestro país? Hoy más que nunca, es importante entender las consecuencias de no valorar adecuadamente a aquellos que arriesgan sus vidas.\n\nHOOK: \"¿Sabías que un soldado gana menos que un trabajador en cualquier oficio civil?\"\n\nEL DATO: Actualmente, el salario mínimo de un soldado en España es inferior al de muchas profesiones civiles, a pesar de que estos últimos se juegan la vida y enfrentan riesgos diaria y constantemente.\n\nBAJADA SANTULA: La falta de incentivos económicos puede llevar a una crisis de recursos humanos en el ejército. Esto no solo afecta a las fuerzas armadas, sino que pone en riesgo la seguridad del país, ya que un ejército bien preparado y motivado es crucial para la defensa nacional.\n\nREF. CULTURA: \"Sin un ejército fuerte, no hay paz.\" - N/A"
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\n**ÁNGULO EDITORIAL:** La infraestructura digital subacuática es esencial para nuestra conexión global. El nuevo cable Medusa representa una mejora significativa en la velocidad y capacidad de internet en Europa y su impacto se sentirá en la vida diaria de millones de personas.\n\n**HOOK:** \"¿Sabías que el 98% de nuestra conexión a internet viaja por el océano?\"\n\n**EL DATO:** El cable Medusa, de 8.700 kilómetros, conectará España con el resto del mundo y está diseñado para soportar el creciente tráfico de datos. Este cable es el más grande del Mediterráneo y su instalación promete mejorar la velocidad de internet en el continente.\n\n**BAJADA SANTULA:** Imagina poder ver tus series favoritas en streaming sin interrupciones, o realizar videoconferencias sin cortes. La mejora en la infraestructura de internet, como la que traerá Medusa, garantiza que tu experiencia digital sea más fluida y eficiente.\n\n**REF. CULTURA:** \"La red que nos conecta a todos, como decía el libro 'El mundo es un pañuelo' de David Mitrany, se fortalece con cada nuevo hilo que se teje.\""
     },
     {
-        "titulo": "\"Si no frenamos la IA, los seres humanos quedarán obsoletos\", un investigador de Anthropic advierte sobre el futuro del empleo",
-        "link": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
-        "medio": "Xataka",
+        "titulo": "6 snacks saludables para recuperar energía durante el día sin sumar otra taza de café",
+        "link": "https://www.infobae.com/salud/2026/12/19/6-snacks-saludables-para-recuperar-energia-durante-el-dia-sin-sumar-otra-taza-de-cafe/",
+        "medio": "Infobae Salud",
         "idioma": "es",
-        "fecha": "18/12/2026",
+        "fecha": "19/12/2026",
         "score": 20.0,
         "provider": "openai",
-        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: La inteligencia artificial está transformando el mercado laboral a una velocidad alarmante. ¿Estamos preparados para un futuro donde nuestras habilidades sean reemplazadas por máquinas? Este tema no solo afecta a los tecnólogos, sino a todos los trabajadores. \n\nHOOK: \"¿Estamos a un paso de volvernos obsoletos? La IA podría tener la respuesta.\"\n\nEL DATO: Según Tao Lin, investigador de IA en Anthropic, si no regulamos el desarrollo de la inteligencia artificial, podríamos enfrentar una realidad donde la mayoría de los empleos humanos sean reemplazados por máquinas. A lo largo de la historia, tecnologías como los telares o las máquinas de escribir han provocado la obsolescencia de ciertas profesiones, pero la IA lleva esto a un nuevo nivel.\n\nBAJADA SANTULA: Este es un llamado a la acción. La evolución de la IA no solo requiere habilidades técnicas, sino también una adaptación continua de nuestra mentalidad y habilidades. Es esencial que los trabajadores se preparen para roles que complementen a la IA, en lugar de competir con ella. La educación y la capacitación serán claves para mantener la relevancia en el mundo laboral.\n\nREF. CULTURA: \"La historia se repite, pero esta vez, la máquina puede aprender\". (N/A)"
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: Muchas personas enfrentan la fatiga y la falta de concentración a lo largo del día, especialmente en jornadas laborales exigentes. Con una alimentación adecuada, es posible mantener la energía sin recurrir al café, lo que puede tener un impacto positivo en nuestra productividad y bienestar general.\n\nHOOK: \"¿Te sientes cansado a mitad del día? ¡No más café, prueba estos snacks!\"\n\nEL DATO: Comer snacks que contengan proteínas, fibra, grasas insaturadas y carbohidratos integrales puede ayudar a mantener tus niveles de energía y concentración, evitando las caídas bruscas de glucosa que provocan el cansancio.\n\nBAJADA SANTULA: Incorporar estos snacks saludables en tu rutina diaria puede ser la clave para mantenerte alerta y productivo. Por ejemplo, unas almendras, una pieza de fruta o un yogur griego pueden ser opciones rápidas y nutritivas que te mantendrán en forma durante el día.\n\nREF. CULTURA: \"Que la comida sea tu medicina\" - Hipócrates. Esto nos recuerda que lo que comemos puede tener un gran impacto en nuestra salud y energía."
+    },
+    {
+        "titulo": "Nachum Ulanovsky, el neurocientífico que llevó el estudio del cerebro a la naturaleza: “El entorno real tiene una ventaja: se puede cuantificar”",
+        "link": "https://www.infobae.com/salud/ciencia/2026/12/19/nachum-ulanovsky-el-neurocientifico-que-llevo-el-estudio-del-cerebro-a-la-naturaleza-el-entorno-real-tiene-una-ventaja-se-puede-cuantificar/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "19/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: Hoy más que nunca, entender cómo nuestro entorno afecta nuestra mente es crucial para el bienestar. La investigación de Nachum Ulanovsky nos muestra que la naturaleza no solo inspira, sino que mejora nuestras capacidades cognitivas.\n\nHOOK: \"¿Sabías que la naturaleza puede cambiar la manera en que funciona tu cerebro?\"\n\nEL DATO: Un neurocientífico del Instituto Weizmann registró por primera vez la actividad de neuronas individuales en murciélagos volando al aire libre. Esto revela cómo los entornos naturales influyen en la memoria y la orientación, y ofrece nuevas perspectivas sobre enfermedades como el Alzheimer.\n\nBAJADA SANTULA: Al salir al aire libre y conectar con la naturaleza, no solo despejamos la mente, sino que también potenciamos nuestras habilidades cognitivas. Esta investigación nos invita a reconsiderar cómo pasamos nuestro tiempo libre y su impacto en nuestra salud mental.\n\nREF. CULTURA: \"La vida es un viaje, no un destino.\" - Ralph Waldo Emerson. Esta frase nos recuerda que el entorno en el que vivimos y nos movemos tiene un papel fundamental en nuestro desarrollo personal y mental."
+    },
+    {
+        "titulo": "El calzado que los podólogos recomiendan evitar a mujeres mayores de 50 años, y no son los tacos",
+        "link": "https://www.infobae.com/salud/2026/12/19/el-calzado-que-los-podologos-recomiendan-evitar-a-mujeres-mayores-de-50-anos-y-no-son-los-tacos/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "19/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: A medida que envejecemos, nuestros pies requieren mayor atención y cuidado. Elegir el calzado adecuado se vuelve crucial para prevenir problemas de salud a largo plazo, especialmente en mujeres mayores de 50 años.\n\nHOOK: \"¿Sabías que hay un tipo de zapato que los podólogos desaconsejan para mujeres mayores de 50? ¡Te sorprenderá saber cuál es!\"\n\nEL DATO: Tres especialistas han coincidido en que los zapatos planos y sin soporte, como las sandalias tipo \"flip-flop\", son los más perjudiciales para la salud del pie en esta etapa de la vida. Estos modelos pueden provocar dolor, fatiga y problemas en la estructura del pie.\n\nBAJADA SANTULA: Es fundamental prestar atención al calzado que elegimos cada día. Optar por zapatos que ofrezcan soporte y comodidad puede marcar la diferencia en nuestra calidad de vida. Considera invertir en calzado ergonómico que cuide tus pies y, por ende, tu bienestar general.\n\nREF. CULTURA: \"Un paso a la vez\", frase que refleja la importancia de cuidar cada aspecto de nuestra salud, incluido lo que llevamos en nuestros pies."
+    },
+    {
+        "titulo": "Qué tener en cuenta al planificar las vacaciones para evitar lesiones y otros problemas de salud",
+        "link": "https://www.infobae.com/salud/2026/12/19/que-tener-en-cuenta-al-planificar-las-vacaciones-para-evitar-lesiones-y-otros-problemas-de-salud/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "19/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "**FICHA DE PRODUCCIÓN PARA REELS**\n\nÁNGULO EDITORIAL: Planificar unas vacaciones no solo se trata de diversión, sino también de cuidar nuestra salud. Comprender los riesgos y cómo prevenir lesiones puede convertir un viaje en una experiencia inolvidable.\n\nHOOK: \"¡Tus vacaciones no deben ser un dolor de cabeza! Aquí te contamos cómo evitarlos.\"\n\nEL DATO: Un estudio revela que el 30% de las lesiones durante las vacaciones son causadas por actividades físicas inesperadas. Además, el cambio de rutina y el estrés del viaje pueden aumentar el riesgo de problemas de salud.\n\nBAJADA SANTULA: Antes de salir, asegúrate de informarte sobre las actividades que harás y tu estado físico. Realiza un chequeo médico si planeas hacer ejercicio intenso y no olvides llevar un botiquín básico. Así, podrás disfrutar al máximo sin preocupaciones.\n\nREF. CULTURA: \"El viaje de mil millas comienza con un solo paso.\" - Lao Tzu."
+    },
+    {
+        "titulo": "La salud se volvió viral: los riesgos de los consejos y las curas milagrosas en redes",
+        "link": "https://www.infobae.com/salud/2026/12/19/la-salud-se-volvio-viral-los-riesgos-de-los-consejos-y-las-curas-milagrosas-en-redes/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "19/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La desinformación en salud puede tener consecuencias graves en la vida de las personas. En un mundo donde la información se viraliza rápidamente, es crucial aprender a identificar qué consejos son confiables y cuáles son solo promesas vacías.\n\nHOOK: \"¿Confías en lo que ves en las redes sobre salud? ¡Cuidado, podría ser un engaño!\"\n\nEL DATO: Estudios muestran que más del 60% de los consejos de salud que circulan en redes sociales son inexactos o engañosos. Esto puede llevar a decisiones perjudiciales para la salud, ya que la medicina debe centrarse en las personas, no en soluciones instantáneas.\n\nBAJADA SANTULA: En nuestra vida diaria, es fácil dejarnos llevar por lo que vemos en las redes. Antes de seguir un consejo de salud, pregúntate: ¿de dónde viene esta información? Consultar a un profesional siempre es la mejor opción, porque tu salud no es un juego.\n\nREF. CULTURA: \"La verdad sobre el caso Savolta\" de Eduardo Mendoza, que ilustra cómo las apariencias pueden ser engañosas y la importancia de la verificación en un mundo lleno de información manipulada."
+    },
+    {
+        "titulo": "¿Por qué dejamos todo para último momento? Un estudio explica qué impulsa la procrastinación y cómo evitarla",
+        "link": "https://www.infobae.com/salud/2026/12/19/por-que-dejamos-todo-para-ultimo-momento-un-estudio-explica-que-impulsa-la-procrastinacion-y-como-evitarla/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "19/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La procrastinación no es solo un hábito, es una lucha interna entre lo que sabemos que debemos hacer y lo que preferimos hacer en el momento. Entender este conflicto nos puede ayudar a tomar decisiones más efectivas en nuestra vida diaria, mejorando nuestra productividad y bienestar.\n\nHOOK: ¿Por qué dejamos todo para el final? La respuesta podría sorprenderte.\n\nEL DATO: Un estudio de la Universidad de Nueva York revela que la procrastinación se origina de decisiones continuas entre el esfuerzo que implica una tarea y la gratificación instantánea de otras actividades. Además, el perfeccionismo puede agravar este ciclo, ya que tememos no alcanzar nuestras propias expectativas.\n\nBAJADA SANTULA: Reconocer que la procrastinación es un conflicto emocional nos permite abordarlo de manera más efectiva. Establecer metas pequeñas y alcanzables, y aceptar que no todo tiene que ser perfecto, puede liberarnos de esa carga y ayudarnos a avanzar en nuestras tareas.\n\nREF. CULTURA: \"La perfección es enemiga de lo bueno.\" – Voltaire."
+    },
+    {
+        "titulo": "Los 10 acontecimientos que marcaron la salud de las Américas en 2026: del brote de sarampión a la prevención del VIH",
+        "link": "https://www.infobae.com/salud/2026/12/18/los-10-acontecimientos-que-marcaron-la-salud-de-las-americas-en-2026-del-brote-de-sarampion-a-la-prevencion-del-vih/",
+        "medio": "Infobae Salud",
+        "idioma": "es",
+        "fecha": "19/12/2026",
+        "score": 20.0,
+        "provider": "openai",
+        "ficha": "FICHA DE PRODUCCIÓN PARA REELS\n\nÁNGULO EDITORIAL: La salud de las Américas es un tema que nos afecta a todos. Los avances y retrocesos en la salud pública impactan nuestras vidas diarias, desde la prevención de enfermedades hasta la disponibilidad de tratamientos. Conocer estos acontecimientos nos ayuda a entender mejor nuestro entorno y a defender nuestro bienestar.\n\nHOOK: \"¿Sabías que la salud en las Américas ha avanzado y retrocedido en 2026? ¡Aquí te contamos los hitos más importantes!\"\n\nEL DATO: La Organización Panamericana de la Salud (OPS) identificó diez eventos clave en 2026 que han influido en la salud pública, desde brotes de sarampión hasta innovaciones en la prevención del VIH. Estos acontecimientos reflejan el progreso en la eliminación de enfermedades y la respuesta a crisis humanitarias.\n\nBAJADA SANTULA: Estos avances y desafíos en salud no son solo estadísticas; son historias de vidas afectadas. Por ejemplo, la prevención del VIH significa más personas con acceso a tratamientos y menos estigmas, mientras que los brotes de sarampión nos recuerdan la importancia de la vacunación en nuestras comunidades.\n\nREF. CULTURA: \"El médico de su honra\" de Calderón de la Barca, donde se refleja la lucha constante por la salud y el bienestar en una sociedad que enfrenta desafíos."
     }
 ]
